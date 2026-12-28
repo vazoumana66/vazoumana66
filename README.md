@@ -14,13 +14,13 @@ Analyse de données, apprentissage automatique, vision par ordinateur et mise en
 |---|---|---|
 | **[Cartographie des inondations](https://github.com/sehoue600-dev/PROJET-DEEP-LEARNIG)** (avec IRIE Bi Sehoue) | Fusion Sentinel-1 / Sentinel-2, IoU de 83,5 % sur Sen1Floods11 | PyTorch, SegFormer |
 | **[Classification des fèves de cacao](https://github.com/vazoumana66/projet2DeepLearning)** | 4 470 images, trois catégories, F1 macro de 0,98 en test | scikit-learn, TensorFlow |
+| **[Occupation des sols à Yamoussoukro](https://github.com/vazoumana66/occupation-des-sols-yamoussoukro)** (avec ZINTA Arthur et IRIE Bi Sehoue) | Réseaux de neurones, Random Forest, SVM et XGBoost comparés, avec validation spatiale | Keras, scikit-learn |
 | **[API de prédiction du churn](https://github.com/vazoumana66/churn-api)** | Service conteneurisé, testé, livré en continu et supervisé | FastAPI, Docker, Prometheus |
 
 ## Autres travaux
 
 | Projet | Outils |
 |---|---|
-| Occupation des sols à Yamoussoukro par réseaux de neurones | Python, Keras |
 | Prédiction de l'attrition des employés | Python, scikit-learn |
 | Analyse de 41 629 transactions commerciales | ACP, K-means, ARIMA |
 | Production de cacao et changement climatique | R, économétrie |
