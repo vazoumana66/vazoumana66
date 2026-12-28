@@ -2,7 +2,9 @@
 
 Étudiant en Master 2 Data Science & Intelligence Artificielle à l'Université Félix Houphouët-Boigny (Abidjan), en partenariat avec l'Université Rennes 2, après une licence en mathématiques appliquées.
 
-J'analyse des données, j'entraîne des modèles et je les mets en production. Je suis disponible pour un stage.
+Un même chiffre peut changer de sens selon la façon dont on le regarde. C'est ce qui me passionne dans les données.
+
+Je suis disponible pour un stage.
 
 #### Projets
 
