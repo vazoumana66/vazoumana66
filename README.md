@@ -14,8 +14,8 @@ J'analyse des données, j'entraîne des modèles et je les mets en production. J
 | [Attrition des employés](https://github.com/vazoumana66/attrition-employes) | Facteurs de départ de 1 001 employés ; régression logistique retenue (AUC de 0,86) · [rapport](https://github.com/vazoumana66/attrition-employes/blob/main/rapport.pdf) | Python, scikit-learn, statsmodels |
 | [Énergie mondiale](https://github.com/vazoumana66/energie-mondiale) | Sources, régions et renouvelables de 1990 à 2022, avec un tableau de bord interactif (avec OULOBO Elmas Trésor) · [rapport](https://github.com/vazoumana66/energie-mondiale/blob/main/rapport.pdf) | R, Shiny, ggplot2 |
 | [Connectivité numérique en Afrique de l'Ouest](https://github.com/vazoumana66/connectivite-afrique-ouest) | Accès à Internet et au mobile dans quatre pays, avec une application interactive (avec OULOBO Elmas Trésor) · [rapport](https://github.com/vazoumana66/connectivite-afrique-ouest/blob/main/rapport.pdf) | R, Shiny, Plotly |
-| Ventes d'un grand magasin | Analyse de 41 629 relevés journaliers de vente : segmentation et prévision | ACP, K-means, ARIMA |
-| Production de cacao et climat | Étude économétrique (avec OULOBO Elmas Trésor) | R |
+| [Ventes d'un grand magasin](https://github.com/vazoumana66/ventes-grand-magasin) | Six ans de ventes, profils de 19 vendeurs et prévision : la dépense par client explique la baisse (avec KONE Gnidian Carine Zenab, N'GUESSAN N'Da Axel William et OULOBO Elmas Trésor) · [rapport](https://github.com/vazoumana66/ventes-grand-magasin/blob/main/rapport.pdf) | Python, scikit-learn, statsmodels |
+| [Cacao, prix et climat en Côte d'Ivoire](https://github.com/vazoumana66/cacao-climat-cote-divoire) | Étude économétrique de 1994 à 2024 : la hausse de la production vient surtout de la tendance (avec OULOBO Elmas Trésor) · [rapport](https://github.com/vazoumana66/cacao-climat-cote-divoire/blob/main/rapport.pdf) | R, tseries, lmtest |
 
 #### Outils
 
